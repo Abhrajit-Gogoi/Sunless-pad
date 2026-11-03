@@ -1,10 +1,9 @@
-Item #,Quantity Required,Component Description
-1,1,Custom PCB
-2,1,3d Printed Case (Top + Bottom)
-3,1,Seeed XIAO RP2040
-4,1,EC11 Rotary encoder
-5,9,MX-Style Switches
-6,9,White blank DSA keycaps
-7,9,Through-hole 1N4148 Diodes
-8,4,M3x16mm screws
-9,4,M3x5mx4mm heatset inserts
+Item #,Quantity Required,Component Description, price (in rupees), link
+1,1,Custom PCB,
+2,1,3d Printed Case (Top + Bottom), 900, https://3ding.in/print/
+3,1,Seeed XIAO RP2040, 1535, https://www.amazon.in/Microcontroller-Dual-Core-MicroPython-CircuitPython-Interfaces/dp/B09NNVNW7M/ref=sr_1_2?crid=2EBM1SSHE18FZ&dib=eyJ2IjoiMSJ9._iB7m8gmaAj3uFDWqfn_1Gt5iG7DNimIVif3mWPgnll7ErmEXWU1In9pF9L2DebR05Ki-_qOIqqfbhv_jmyF48akehe-rSOlQuUV5VR83qDLjAPyhcsxFNXeuRvcGQ3VSaVQwjEpgv_JJPGak4PFM2VlyODgk29fsQoRxDcjTIWQELXxTl3vQSY3I66ugr35wAFBZ15Y6LNvUXQaY4c_lXsQmGdQ4aBX8nGPs0m7N72GGwlIfg1R59kso_VM7lXt_trPINw2ZbMRDDMlpx_b7TAhsB8IXQTXaLDTPCHzQmk.DD0gRpS7UX_M3zWP3U_R3VZAuYynEVnO0EtaJSd2hNQ&dib_tag=se&keywords=seeed+xiao+rp2040&qid=1793730003&sprefix=seeed+xiao+rp2040%2Caps%2C319&sr=8-2
+4,1,EC11 Rotary encoder,250, https://www.amazon.in/CentIoT-Encoder-Digital-Potentiometer-Control/dp/B0888RVZSN?crid=2TA6Z4WXF0AMR&dib=eyJ2IjoiMSJ9.b1PbeQHTIP4ArwO2iLAQbi6YJqxtDyPK6JyWCHIN1PQGciazv7ATnQQIhHjYIAn5LKUpQUq6XmNs43cp9MIk0tRxp_5zDnVi4APJvh_tDI42FvHlRJZY5Frp1dZqrZaEhTM32p7zjYkTKBMbzaNBAqHgj-AAQI-xqUypm-2-3aOBzfQU8WcJAqRIj03MZNDWAzo6wtNatbg64mRxZgO_PW7ChRXxP3ocSMKoALZR-0zYIMGd-aVDA4nzvjmQYs0THTk39JWfLDI1WegpseTmslyfrAqbHpSffzJL2QNnLWQ.kwpsvvq52tq0yhoQ5ZTFTXs7wo1uw5mZIDDj8VPqVdM&dib_tag=se&keywords=ec11+rotary+encoder+with+push+button&qid=1793730522&sprefix=ec11+rotary+encoder%2Caps%2C316&sr=8-3
+5,10,MX-Style Switches, 2225, https://www.amazon.in/Original-Cherry-Switches-Mechanical-Keyboard/dp/B09J3FWGVQ?crid=1QHOQU7QOYV6O&dib=eyJ2IjoiMSJ9.4y95NbINZ6gfGkEWwf9kw9BJV23-VxkW-hg7A3jAwABHIvUniTL2pxDcHri_qysMuY0aZnBj-ifgJSuDRUidvVV0Q6K_8-kYc1X5Sj1eEhozzhfMwPq1Gv0KmnhyuFnNVEJoA2tr_aUV3haOcf-_1zxiCTrw_HDisZbFb6N56zFkyr_Kf7l9QZa0BSTeDQ2cHrNDgCKV_qlWsMRFIKPJizy1m4ql6l-VC8YAT3kGt-Y.wXfqWFQshN99dllttoChCuNy2VMQu7qQmNTDUtwuPMI&dib_tag=se&keywords=mx+style+switches&qid=1793730597&sprefix=mx+style+switches%2Caps%2C297&sr=8-12
+6,9,White blank DSA keycaps,451,https://www.amazon.in/Mechanical-Computers-Networking-Keyboards-Accessories/dp/B0H4LSCRPY?crid=3NTC61XO7AZ00&dib=eyJ2IjoiMSJ9.JNAQCyiWGAYuOKIVQQs_ez4K7TDelbJ-FgNzWrVnn9PG9zSn_-iNx9sYZ4LPXTvKDqjoFN7Dpv5FzXK8AciHNX1Yi1XxXs42bD1JtpAj7T0vMl6pZwEEXrjgQzy2g9VFlFVvqGG-0YL9fmuTFj8EuxF2kljievGg_eKSNZQ9Xez5TtNzMC6PQGAeUbdf6yrKdc6GnqLhYV1thv7ibHNKLO7weACXXehTRwBcF45s8To.NkP6kGvvsDCAct2dOpK9l6IFe88q090vJD818ikWI_k&dib_tag=se&keywords=white+blank+dsa+keycaps&qid=1793730701&sprefix=white+blank+dsa+keycaps%2Caps%2C319&sr=8-2
+7,9,Through-hole 1N4148 Diodes,69 + 59(delivery) = 128,https://www.amazon.in/Vasp-Electronics-Diode-1N4148-Signal/dp/B07C1N5QP8?crid=1I2FZ2ZG42STP&dib=eyJ2IjoiMSJ9.DTk7YKUeL8rIbT-0ZlSi-i4qFcJ3LmBF-ZlS5_JDkpuLu4PcNuBnVkMJ2Pvi3-tcb5uTM9zR0qE_0YQr4iwvhjj_1teGXFNgoFVNkH5ExPOKX5hq8PnR79rXRUSmy-PhT6nKhecQFXqB1M1dMn-AaN6NOKxUsEzr1XCGkAvdbBJ8aW8c_tEGIjltlwX3wBVXLcFuGd2ZcBkO1VrJRxBq9Y__4hayMVLmYbHpBROvec4at2fXLkYQzGxo3YG1ye3rhru_FhjRcf--HMmOmztpx6opr7xzx6SQy61XTRMfKL4.mcfzt9dhyuw85HEm7WvCx8zYGP0_dRt80YRw_sK1fGc&dib_tag=se&keywords=1n1418+diodes&qid=1793730742&sprefix=1n1418+diodes%2Caps%2C265&sr=8-9
+8,4,M3x16mm screws,149,https://www.amazon.in/Rpi-shop-Stainless-Machine-Quantity/dp/B07X9TBG52?crid=2ZDHLBQPWLF0N&dib=eyJ2IjoiMSJ9.m_zmex-zAaov9tK7a6m1LN_-iMJUvx_lfR2mOLpILguOkJ60Ot-9eh2ofZMw2t3M4Z-ZXIsoS0eZtUpE2av50-id4Dfc4zrzcKU5CMtWsdXF8rsf4umus_z_KraeyLc_nKUfyBTml1_9o_Uv40jeDehdaFWH78YaAW0VkcCl1kzEj_QUDIylNJLyZKXB_OLMUSKrkO3izGjX0oWVqmZeOHQHBkrTiX2mtPJvpN34TWPvEY_jkEdMY61JJrsT6JdYuddJIBF6WOBRJFwDN85n_fKgoM-hKnplznwKhQvdvgA.n-dmw5EbQwcjaQbJsoPTZm_htYPnlULfdEbmHWbXyOI&dib_tag=se&keywords=m3+16mm+screw&qid=1793730997&sprefix=m3+16mm%2Caps%2C382&sr=8-5
