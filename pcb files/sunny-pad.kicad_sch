@@ -615,6 +615,287 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SK6812MINI-E:SK6812MINI-E"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -3.556 5.842 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Value" "SK6812MINI-E"
+				(at 1.27 -5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "SK6812MINI-E - 3.2x2.8x1.78mm"
+				(at 1.27 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+				(at 2.54 -9.525 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "RGB LED with integrated controller"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "RGB LED NeoPixel Mini addressable"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED*SK6812MINI*PLCC*3.5x3.5mm*P1.75mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SK6812MINI-E_0_0"
+				(text "RGB"
+					(at 2.286 -4.191 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(symbol "SK6812MINI-E_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 1.778 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.556) (xy 1.778 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -3.556) (xy 2.667 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SK6812MINI-E_1_1"
+				(text "NOT SK6812MINI"
+					(at 8.636 6.604 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "DOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -1435,6 +1716,42 @@
 		(uuid "0b2ff3ad-f5a0-4d0d-8d41-358a3d3907ec")
 	)
 	(junction
+		(at 91.44 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ef5ec07-9137-4ac2-8afc-107b0264a050")
+	)
+	(junction
+		(at 91.44 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10d13e51-f9d6-4c27-9ab0-8d86e60e1575")
+	)
+	(junction
+		(at 193.04 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14095856-ad22-4d2d-94d9-b527eba24add")
+	)
+	(junction
+		(at 26.67 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20e37b98-45d2-4932-97dd-4c129a657457")
+	)
+	(junction
+		(at 91.44 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2bb7c7e6-519c-459f-8b5e-fe7cdc7fb71e")
+	)
+	(junction
+		(at 26.67 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40daba93-888c-49ad-83de-af89415f3d39")
+	)
+	(junction
 		(at 168.91 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1459,10 +1776,64 @@
 		(uuid "7f631d75-6bab-43b7-9417-d15ca712393a")
 	)
 	(junction
+		(at 91.44 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "810a5d00-bcce-4a4d-8b94-b87d17ef20f5")
+	)
+	(junction
+		(at 45.72 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9186f4b2-5e52-4138-b9cb-11d9d064ea4f")
+	)
+	(junction
+		(at 45.72 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95b98af7-0f3a-4052-8b5e-c2224edf1f74")
+	)
+	(junction
+		(at 45.72 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab2579ee-87a0-43ff-8f3c-f12663524ad0")
+	)
+	(junction
 		(at 140.97 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b18339d3-dedc-4f71-950f-0cb10d141b72")
+	)
+	(junction
+		(at 91.44 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b70ce93b-d89d-4e2a-8c40-8ad450118de5")
+	)
+	(junction
+		(at 142.24 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bcf9342d-6ef3-4c68-aa34-bb1ee79afd25")
+	)
+	(junction
+		(at 142.24 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cfc7c3a7-e224-4017-9186-03bdf91cce1e")
+	)
+	(junction
+		(at 142.24 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df3b4f72-960d-4cc6-90b9-11415057e7e6")
+	)
+	(junction
+		(at 193.04 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8c5b0e4-11bc-4bab-8b64-19bbc949a249")
 	)
 	(junction
 		(at 168.91 77.47)
@@ -1489,6 +1860,12 @@
 		(uuid "f1e21485-7f9a-4dd0-b263-d52a9c28a3d2")
 	)
 	(junction
+		(at 91.44 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5db46f7-35ce-4b8f-86e9-832138e3bae7")
+	)
+	(junction
 		(at 151.13 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1500,6 +1877,12 @@
 		(color 0 0 0 0)
 		(uuid "f6abe502-5296-4be4-9855-a77fceb7534f")
 	)
+	(junction
+		(at 142.24 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f721bc40-5efa-4dc4-84c4-3c3cb1819955")
+	)
 	(no_connect
 		(at 78.74 58.42)
 		(uuid "3462e3ee-fbf5-4795-a5e1-37032b51e357")
@@ -1507,6 +1890,64 @@
 	(no_connect
 		(at 38.1 68.58)
 		(uuid "3b0bf6b1-a560-4d71-a219-82a8a027741c")
+	)
+	(no_connect
+		(at 228.6 96.52)
+		(uuid "efc81301-d015-4546-a123-e2bf6b79ae5c")
+	)
+	(no_connect
+		(at 149.86 172.72)
+		(uuid "f109824f-4c49-40dc-9682-5bcd959e600c")
+	)
+	(wire
+		(pts
+			(xy 26.67 143.51) (xy 26.67 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05494c7b-a042-4142-98d7-ac2722138c94")
+	)
+	(wire
+		(pts
+			(xy 53.34 162.56) (xy 38.1 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09a6c7eb-ae0d-4841-a30a-20721a44e21a")
+	)
+	(wire
+		(pts
+			(xy 91.44 120.65) (xy 142.24 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b608a3d-3e99-47b3-9080-432b65b6854f")
+	)
+	(wire
+		(pts
+			(xy 99.06 128.27) (xy 99.06 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10ec8b49-144c-48a2-92d0-01a6de00ff63")
+	)
+	(wire
+		(pts
+			(xy 26.67 165.1) (xy 45.72 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13995ec2-ad18-4533-bab5-8d9ef7a0db2b")
 	)
 	(wire
 		(pts
@@ -1520,6 +1961,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 172.72) (xy 57.15 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "170a7fb5-26e7-44f5-b96d-ef4e05ee735c")
+	)
+	(wire
+		(pts
 			(xy 133.35 62.23) (xy 151.13 62.23)
 		)
 		(stroke
@@ -1527,6 +1978,56 @@
 			(type default)
 		)
 		(uuid "17da3fe4-9a43-429b-9e38-4575bb1ac499")
+	)
+	(wire
+		(pts
+			(xy 149.86 128.27) (xy 149.86 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18ee9975-17c6-4e95-952c-6dfc38d25255")
+	)
+	(wire
+		(pts
+			(xy 149.86 138.43) (xy 134.62 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22b01361-a546-4a8e-8ea3-6dd9cf2b58b4")
+	)
+	(wire
+		(pts
+			(xy 53.34 139.7) (xy 38.1 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22f42680-265b-42a3-851b-20620e388ddf")
+	)
+	(wire
+		(pts
+			(xy 193.04 135.89) (xy 193.04 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "233db663-93ed-42a5-8292-2a1ce8080d38")
+	)
+	(wire
+		(pts
+			(xy 26.67 107.95) (xy 26.67 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cffc8f3-3e3d-49af-b9f9-c44e8ed7dcb7")
 	)
 	(wire
 		(pts
@@ -1540,6 +2041,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 158.75) (xy 142.24 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3719747f-bd01-4639-ab3a-ffe219f642f1")
+	)
+	(wire
+		(pts
 			(xy 158.75 54.61) (xy 158.75 69.85)
 		)
 		(stroke
@@ -1547,6 +2058,26 @@
 			(type default)
 		)
 		(uuid "40973c0b-473b-47f5-ad84-366f92a0a8ef")
+	)
+	(wire
+		(pts
+			(xy 57.15 172.72) (xy 57.15 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4263c472-101d-46f1-9694-9c7bbb125341")
+	)
+	(wire
+		(pts
+			(xy 134.62 161.29) (xy 134.62 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "461fc2b4-e012-4f67-ad1c-137fe2317ed2")
 	)
 	(wire
 		(pts
@@ -1560,6 +2091,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 128.27) (xy 134.62 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f15ac79-39c0-4f8e-9a23-6d442b973af1")
+	)
+	(wire
+		(pts
 			(xy 140.97 49.53) (xy 140.97 54.61)
 		)
 		(stroke
@@ -1567,6 +2108,36 @@
 			(type default)
 		)
 		(uuid "5254ae5f-16b3-444a-ad30-a12f3ad084fb")
+	)
+	(wire
+		(pts
+			(xy 26.67 143.51) (xy 45.72 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58365cbb-acbd-4148-9bff-5f770c664082")
+	)
+	(wire
+		(pts
+			(xy 193.04 135.89) (xy 193.04 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c74ccf5-3383-42b7-b7d2-9d4eda22a86c")
+	)
+	(wire
+		(pts
+			(xy 38.1 162.56) (xy 38.1 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f67562f-4fee-485b-8837-8a912c966a0a")
 	)
 	(wire
 		(pts
@@ -1580,6 +2151,36 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 172.72) (xy 102.87 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62cff247-3710-475f-b640-1629cbd37556")
+	)
+	(wire
+		(pts
+			(xy 99.06 151.13) (xy 99.06 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6710d10d-1a30-4434-be3b-69725cddc94d")
+	)
+	(wire
+		(pts
+			(xy 193.04 158.75) (xy 193.04 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67e70691-bb8b-4702-b166-a120070a8969")
+	)
+	(wire
+		(pts
 			(xy 123.19 69.85) (xy 123.19 88.9)
 		)
 		(stroke
@@ -1590,6 +2191,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 172.72) (xy 102.87 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72f25eb9-3b8f-4498-a5bc-810ca2f89386")
+	)
+	(wire
+		(pts
 			(xy 158.75 49.53) (xy 158.75 54.61)
 		)
 		(stroke
@@ -1597,6 +2208,66 @@
 			(type default)
 		)
 		(uuid "741edb8e-a016-4a50-af29-4c15db95364a")
+	)
+	(wire
+		(pts
+			(xy 83.82 161.29) (xy 83.82 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7878281f-c30e-4d89-99ab-466cdf684663")
+	)
+	(wire
+		(pts
+			(xy 99.06 139.7) (xy 83.82 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7aeb19b8-99a0-4107-9c00-fbfb890ea5fe")
+	)
+	(wire
+		(pts
+			(xy 38.1 139.7) (xy 38.1 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7af67a8d-2a28-4c62-ab90-78c12ff9d52b")
+	)
+	(wire
+		(pts
+			(xy 149.86 161.29) (xy 134.62 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be9ab76-b002-4278-8c72-a1154d8e0e5b")
+	)
+	(wire
+		(pts
+			(xy 26.67 113.03) (xy 45.72 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80d15ee4-40b7-4a30-a2ef-21423ad37605")
+	)
+	(wire
+		(pts
+			(xy 205.74 120.65) (xy 205.74 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84d60339-5637-4a38-82c5-679d0eb12709")
 	)
 	(wire
 		(pts
@@ -1620,6 +2291,26 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 135.89) (xy 91.44 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c9f31d5-26cc-4dd5-80a0-2bbe2931f668")
+	)
+	(wire
+		(pts
+			(xy 45.72 158.75) (xy 91.44 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bd2ac18-232e-4703-8227-15728d71626e")
+	)
+	(wire
+		(pts
 			(xy 123.19 49.53) (xy 123.19 54.61)
 		)
 		(stroke
@@ -1627,6 +2318,46 @@
 			(type default)
 		)
 		(uuid "9d419ea0-95a5-4c0c-8518-dca4b3bc254d")
+	)
+	(wire
+		(pts
+			(xy 149.86 151.13) (xy 149.86 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f25494d-6355-4383-9d74-747f4e1f29ab")
+	)
+	(wire
+		(pts
+			(xy 45.72 165.1) (xy 91.44 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6a36d79-4598-45e5-b6ae-93a6bca0e769")
+	)
+	(wire
+		(pts
+			(xy 193.04 120.65) (xy 205.74 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6aa9fb7-b216-49ea-8027-01405b53e116")
+	)
+	(wire
+		(pts
+			(xy 57.15 128.27) (xy 83.82 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a898d7a9-808b-4766-a475-5d425eeea447")
 	)
 	(wire
 		(pts
@@ -1640,6 +2371,76 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 138.43) (xy 134.62 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adb7d389-eda2-4260-9832-7887e92686a7")
+	)
+	(wire
+		(pts
+			(xy 91.44 135.89) (xy 142.24 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afde94ff-dfab-47bc-a45f-e21b9ef0a757")
+	)
+	(wire
+		(pts
+			(xy 91.44 180.34) (xy 142.24 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc7b1ebe-58e5-48b5-926e-56029f80ef88")
+	)
+	(wire
+		(pts
+			(xy 26.67 113.03) (xy 26.67 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1c347bd-7651-4fea-bf28-5c8786142d27")
+	)
+	(wire
+		(pts
+			(xy 91.44 143.51) (xy 142.24 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c293aea7-5765-4e8e-a619-5e21e8e567a2")
+	)
+	(wire
+		(pts
+			(xy 45.72 143.51) (xy 91.44 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c63c2e7e-b292-4a38-b35c-d2ef477bdade")
+	)
+	(wire
+		(pts
+			(xy 142.24 158.75) (xy 193.04 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c76c4edf-f5f8-4d61-aa9f-666ffca8dbea")
+	)
+	(wire
+		(pts
 			(xy 158.75 69.85) (xy 158.75 88.9)
 		)
 		(stroke
@@ -1647,6 +2448,16 @@
 			(type default)
 		)
 		(uuid "c8bb9351-1df4-4132-8dd1-222646985a04")
+	)
+	(wire
+		(pts
+			(xy 142.24 120.65) (xy 143.51 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0fa83ad-f279-4537-86ee-b3037e66769f")
 	)
 	(wire
 		(pts
@@ -1660,6 +2471,36 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 151.13) (xy 53.34 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc071384-7596-49e0-a455-5db0ca22c62e")
+	)
+	(wire
+		(pts
+			(xy 83.82 139.7) (xy 83.82 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfce1409-87ed-47e3-8808-9552f35d68fd")
+	)
+	(wire
+		(pts
+			(xy 142.24 180.34) (xy 193.04 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e01b196f-56bb-4ac0-988a-2f5089a2d275")
+	)
+	(wire
+		(pts
 			(xy 133.35 77.47) (xy 151.13 77.47)
 		)
 		(stroke
@@ -1670,6 +2511,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 113.03) (xy 91.44 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e62d9c92-4518-4d44-9c56-ff05047ca0a6")
+	)
+	(wire
+		(pts
 			(xy 151.13 62.23) (xy 168.91 62.23)
 		)
 		(stroke
@@ -1677,6 +2528,66 @@
 			(type default)
 		)
 		(uuid "e87cbd10-e3f7-4bcd-bf96-713cce181655")
+	)
+	(wire
+		(pts
+			(xy 45.72 113.03) (xy 91.44 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8a56537-2851-4f0e-a7b7-851fdfd84ec4")
+	)
+	(wire
+		(pts
+			(xy 91.44 165.1) (xy 142.24 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaa0a38b-c98e-4c63-a913-c06c47fd0a8b")
+	)
+	(wire
+		(pts
+			(xy 53.34 128.27) (xy 53.34 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f382f886-b3fc-4960-b146-4823f9a6a2c9")
+	)
+	(wire
+		(pts
+			(xy 99.06 161.29) (xy 83.82 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f728e7bf-2bb6-4819-b6bd-0b3b6fc9a3a6")
+	)
+	(wire
+		(pts
+			(xy 45.72 180.34) (xy 91.44 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa99c6de-2881-4616-8d2c-aa2268868f03")
+	)
+	(wire
+		(pts
+			(xy 142.24 135.89) (xy 193.04 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fce3eb6a-a475-493d-ac4f-0a5f4e6279f9")
 	)
 	(wire
 		(pts
@@ -1828,6 +2739,16 @@
 		)
 		(uuid "d3c2f2b1-2322-4061-80bf-8f08e3774432")
 	)
+	(label "GP29"
+		(at 38.1 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d94f1f85-d40b-41f3-90b6-9aa107e6ab2b")
+	)
 	(label "SCL"
 		(at 38.1 66.04 180)
 		(effects
@@ -1977,6 +2898,96 @@
 			(project "sunny-pad"
 				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
 					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 91.44 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0f36c42f-1141-441e-97ec-b826a2433ded")
+		(property "Reference" "D15"
+			(at 116.84 166.2998 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 116.84 168.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 92.71 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 93.98 182.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 91.44 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24ce2b5d-bb68-4c2f-903a-7322332fe8e6")
+		)
+		(pin "3"
+			(uuid "45ed5635-cc8e-4f27-be51-d92911f0f6e7")
+		)
+		(pin "2"
+			(uuid "ab81861f-d616-411b-b49e-3bf1e0673e08")
+		)
+		(pin "4"
+			(uuid "8a0086f4-c6c5-4700-b927-0bf8f14bb2eb")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -2160,6 +3171,186 @@
 			(project "sunny-pad"
 				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 91.44 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cc90bf1-d666-4f1b-afe5-38c3712afeb3")
+		(property "Reference" "D13"
+			(at 116.84 121.8498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 116.84 124.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 92.71 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 93.98 137.795 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 91.44 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdd66a3a-021b-48c6-a889-9cd52c50bdc8")
+		)
+		(pin "3"
+			(uuid "46da0099-db51-4441-ab3f-ccd0ca8d8d98")
+		)
+		(pin "2"
+			(uuid "9bdd35b6-f9a8-4784-9402-12ec0fc04dbc")
+		)
+		(pin "4"
+			(uuid "b216bb30-c081-4912-8a83-0d6a24cce1b8")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 45.72 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1f30378a-4ddb-478b-830d-1bd919f3b639")
+		(property "Reference" "D10"
+			(at 71.12 121.8498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 71.12 124.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 46.99 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 48.26 137.795 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 45.72 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bfe93acb-7215-4b9b-99a4-107b5f419dcb")
+		)
+		(pin "3"
+			(uuid "609aba2e-ce98-4490-bc3d-036199c295bb")
+		)
+		(pin "2"
+			(uuid "403c7a7f-ef43-4faf-8862-998868648e44")
+		)
+		(pin "4"
+			(uuid "97be145b-96a6-4234-bc63-33edb16b808d")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -2509,6 +3700,96 @@
 		)
 	)
 	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 91.44 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e2209b8-9087-447c-9ba3-c2320ccf6d55")
+		(property "Reference" "D14"
+			(at 116.84 144.7098 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 116.84 147.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 92.71 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 93.98 160.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 91.44 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7de2caed-16e0-4561-a662-32d170a6fb4a")
+		)
+		(pin "3"
+			(uuid "e3001059-af6d-45d9-9332-8983c0d4add3")
+		)
+		(pin "2"
+			(uuid "b8546382-dbe5-400c-b04b-b3a902473098")
+		)
+		(pin "4"
+			(uuid "ec264acf-bea4-41e5-ad30-2b95196b011d")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 151.13 58.42 90)
 		(unit 1)
@@ -2607,6 +3888,96 @@
 			(project "sunny-pad"
 				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 45.72 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39b9e84c-7252-421a-a057-2cee639417be")
+		(property "Reference" "D12"
+			(at 71.12 166.2998 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 71.12 168.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 46.99 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 48.26 182.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 45.72 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "656eb02d-fee7-4a36-934e-4af2553bef14")
+		)
+		(pin "3"
+			(uuid "9cafc76a-73e4-4204-9de6-eca35c85553d")
+		)
+		(pin "2"
+			(uuid "f03f4dc0-2f18-48b8-88b8-64546b91832e")
+		)
+		(pin "4"
+			(uuid "119d60c3-703f-4e03-a33a-9da7401ca7a7")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -2901,6 +4272,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 45.72 116.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4bd4f8fa-eb2e-4e8b-91d9-811edb2a5cf0")
+		(property "Reference" "D19"
+			(at 48.26 115.5699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 48.26 118.1099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 45.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 45.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 45.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 45.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "51caece5-aa77-48fe-8910-820ca749430a")
+		)
+		(pin "1"
+			(uuid "d3a6ad04-397d-4001-8027-22e146476283")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 128.27 88.9 0)
 		(unit 1)
@@ -3165,6 +4640,96 @@
 		)
 	)
 	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 142.24 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "64e356eb-d7b5-4f08-af67-2e4512ddc883")
+		(property "Reference" "D16"
+			(at 167.64 121.8498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 167.64 124.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 143.51 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 144.78 137.795 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 142.24 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b7e70539-426c-4f07-befe-9a792c059af5")
+		)
+		(pin "3"
+			(uuid "8047e2ac-96ae-40ab-8db5-ae1267db3628")
+		)
+		(pin "2"
+			(uuid "3533c2d9-b312-48a2-bf98-56f5d06be471")
+		)
+		(pin "4"
+			(uuid "1298c520-1bc4-47ac-9a22-0ce3eef55608")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:RotaryEncoder_Switch_MP")
 		(at 228.6 88.9 0)
 		(unit 1)
@@ -3257,6 +4822,96 @@
 		)
 	)
 	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 142.24 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c462035-810a-415c-9917-7d74d11f0fa5")
+		(property "Reference" "D18"
+			(at 167.64 166.2998 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 167.64 168.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 143.51 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 144.78 182.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 142.24 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9811f92-80cd-44f7-bd52-4a16e67adbe2")
+		)
+		(pin "3"
+			(uuid "17fce999-9c79-4edf-891d-53b222a8dd1c")
+		)
+		(pin "2"
+			(uuid "16c0cdf5-905b-421a-a545-18e374d9c683")
+		)
+		(pin "4"
+			(uuid "11f2b878-7d6a-499d-9949-ee0bdbd8bbb3")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 146.05 69.85 0)
 		(unit 1)
@@ -3337,6 +4992,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 26.67 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d64bae9-e914-492c-83bd-d16ba888d9b0")
+		(property "Reference" "#PWR05"
+			(at 26.67 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 26.67 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+			(at 26.67 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 26.67 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64117716-67e0-4b24-8a48-5fa1e04249ce")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 236.22 91.44 90)
 		(unit 1)
@@ -3410,6 +5143,96 @@
 			(project "sunny-pad"
 				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 142.24 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b5fc08a6-a4fd-49fe-9e8d-0d3eafbebf6d")
+		(property "Reference" "D17"
+			(at 167.64 144.7098 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 167.64 147.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 143.51 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 144.78 160.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 142.24 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f2ddf61-d91b-4801-b693-31ff2363d421")
+		)
+		(pin "3"
+			(uuid "263a1bbf-7861-4370-920f-832e718d628f")
+		)
+		(pin "2"
+			(uuid "69396c05-9daa-4622-a56e-a2087e72636b")
+		)
+		(pin "4"
+			(uuid "f2b9adf1-975e-4379-a7f3-772556cf6963")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -3514,6 +5337,96 @@
 			(project "sunny-pad"
 				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SK6812MINI-E:SK6812MINI-E")
+		(at 45.72 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5d35594-42b1-47ed-9ad1-e9441a5396dd")
+		(property "Reference" "D11"
+			(at 71.12 144.7098 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 71.12 147.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 46.99 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+			(at 48.26 160.655 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 45.72 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9416c8f7-fde4-4e26-bae1-33d430adb5a1")
+		)
+		(pin "3"
+			(uuid "564ff63b-2bdb-40fb-a45b-6014dc066ad3")
+		)
+		(pin "2"
+			(uuid "f32bca55-87b3-4a73-b7be-9011a889a51b")
+		)
+		(pin "4"
+			(uuid "f54ddfc1-b2d9-4584-8dc5-bf3c4cb3ff2d")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -4053,6 +5966,84 @@
 			(project "sunny-pad"
 				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
 					(reference "SW7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 205.74 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fed4e333-f2d5-4e95-a346-5d58207c27d3")
+		(property "Reference" "#PWR06"
+			(at 205.74 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 205.74 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7624cfca-1753-482d-b8ae-dd071dc6998d")
+		)
+		(instances
+			(project "sunny-pad"
+				(path "/19bdc4ef-bae4-4826-bc85-4304299b3895"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
